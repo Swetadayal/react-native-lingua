@@ -1,4 +1,4 @@
-import { Text, View } from "@/tw";
+import { Link, Text, View } from "@/tw";
 
 export default function Index() {
   return (
@@ -7,7 +7,15 @@ export default function Index() {
         Agentic Development Course is coming soon on{"\n"}
         jsmastery.com
       </Text>
-
+      <Link
+        href="/onboarding"
+        className="mt-6 px-6 py-3 bg-brand-purple rounded-lg active:opacity-90"
+      >
+        <Text className="text-white font-poppins-semibold text-base">
+          Go to Onboarding
+        </Text>
+      </Link>
     </View>
   );
 }
+
