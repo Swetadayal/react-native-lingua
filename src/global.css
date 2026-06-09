@@ -1,0 +1,265 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+@layer theme {
+  @theme {
+    --font-sans: "Poppins-Regular";
+    --font-poppins: "Poppins-Regular";
+    --font-poppins-medium: "Poppins-Medium";
+    --font-poppins-semibold: "Poppins-SemiBold";
+    --font-poppins-bold: "Poppins-Bold";
+
+    --color-lingua-purple: #6c4ef5;
+    --color-lingua-deep-purple: #5b3bf6;
+    --color-lingua-blue: #4d8bff;
+    --color-lingua-green: #21c16b;
+    --color-brand-purple: #6c4ef5;
+    --color-brand-deep-purple: #5b3bf6;
+    --color-brand-blue: #4d8bff;
+    --color-brand-green: #21c16b;
+    --color-success: #21c16b;
+    --color-warning: #ffc800;
+    --color-streak: #ff8a00;
+    --color-error: #ff4d4f;
+    --color-info: #4d8bff;
+    --color-text-primary: #0d132b;
+    --color-text-secondary: #6b7280;
+    --color-border: #e5e7eb;
+    --color-surface: #f6f7fb;
+    --color-background: #ffffff;
+
+    --radius-lingua-card: 8px;
+    --radius-lingua-swatch: 8px;
+    --radius-lingua-pill: 999px;
+    --spacing-screen-x: 24px;
+    --spacing-section-gap: 18px;
+    --spacing-card-padding: 24px;
+    --spacing-swatch: 78px;
+    --shadow-lingua-card: 0 10px 28px rgb(13 19 43 / 0.04);
+  }
+}
+
+@layer base {
+  :root {
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+  }
+
+  * {
+    letter-spacing: 0;
+  }
+}
+
+@media android {
+  :root {
+    --font-sans: "Poppins-Regular";
+    --font-poppins: "Poppins-Regular";
+    --font-poppins-medium: "Poppins-Medium";
+    --font-poppins-semibold: "Poppins-SemiBold";
+    --font-poppins-bold: "Poppins-Bold";
+  }
+}
+
+@media ios {
+  :root {
+    --font-sans: "Poppins-Regular";
+    --font-poppins: "Poppins-Regular";
+    --font-poppins-medium: "Poppins-Medium";
+    --font-poppins-semibold: "Poppins-SemiBold";
+    --font-poppins-bold: "Poppins-Bold";
+  }
+}
+
+@utility font-poppins {
+  font-family: "Poppins-Regular";
+}
+
+@utility font-poppins-medium {
+  font-family: "Poppins-Medium";
+}
+
+@utility font-poppins-semibold {
+  font-family: "Poppins-SemiBold";
+}
+
+@utility font-poppins-bold {
+  font-family: "Poppins-Bold";
+}
+
+@utility h1 {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Bold";
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 38px;
+}
+
+@utility h2 {
+  color: var(--color-text-primary);
+  font-family: "Poppins-SemiBold";
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 31px;
+}
+
+@utility h3 {
+  color: var(--color-text-primary);
+  font-family: "Poppins-SemiBold";
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 26px;
+}
+
+@utility h4 {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Medium";
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 22px;
+}
+
+@utility body-large {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Regular";
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 26px;
+}
+
+@utility body-lg {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Regular";
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 26px;
+}
+
+@utility body-medium {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Regular";
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 22px;
+}
+
+@utility body-md {
+  color: var(--color-text-primary);
+  font-family: "Poppins-Regular";
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 22px;
+}
+
+@utility body-small {
+  color: var(--color-text-secondary);
+  font-family: "Poppins-Regular";
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+@utility body-sm {
+  color: var(--color-text-secondary);
+  font-family: "Poppins-Regular";
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+@utility caption {
+  color: var(--color-text-secondary);
+  font-family: "Poppins-Regular";
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 15px;
+}
+
+@utility text-color-lingua-purple {
+  color: var(--color-lingua-purple);
+}
+
+@utility lingua-eyebrow {
+  color: var(--color-lingua-deep-purple);
+  font-family: "Poppins-Bold";
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 26px;
+  text-transform: uppercase;
+}
+
+@utility lingua-label {
+  color: var(--color-text-secondary);
+  font-family: "Poppins-SemiBold";
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+
+@utility lingua-screen {
+  background-color: var(--color-background);
+  flex: 1;
+}
+
+@utility lingua-card {
+  background-color: var(--color-background);
+  border-color: var(--color-border);
+  border-radius: var(--radius-lingua-card);
+  border-width: 1px;
+  box-shadow: var(--shadow-lingua-card);
+}
+
+@utility lingua-panel {
+  background-color: var(--color-background);
+  border-color: var(--color-border);
+  border-radius: 8px;
+  border-width: 1px;
+  box-shadow: var(--shadow-lingua-card);
+}
+
+@utility lingua-swatch {
+  border-radius: var(--radius-lingua-swatch);
+  height: var(--spacing-swatch);
+  width: var(--spacing-swatch);
+}
+
+@utility lingua-divider {
+  background-color: var(--color-border);
+  height: 1px;
+}
+
+@utility lingua-section-rule {
+  border-bottom-color: var(--color-border);
+  border-bottom-width: 1px;
+}
+
+@utility lingua-primary-button {
+  align-items: center;
+  background-color: var(--color-lingua-purple);
+  border-radius: 8px;
+  justify-content: center;
+  min-height: 52px;
+}
+
+@utility lingua-primary-button-text {
+  color: var(--color-background);
+  font-family: "Poppins-SemiBold";
+  font-size: 16px;
+  line-height: 22px;
+}
