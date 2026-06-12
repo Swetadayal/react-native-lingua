@@ -83,7 +83,7 @@ export default function OnboardingScreen() {
       {/* CTA Get Started Button (Fixed at Bottom) */}
       <View className="px-6 mt-4 w-full">
         <Pressable
-          onPress={() => router.replace("/")}
+          onPress={() => router.push("/sign-up")}
           className="bg-brand-purple h-[56px] w-full flex-row justify-center items-center rounded-full relative active:opacity-90 shadow-sm"
         >
           <Text className="text-white font-poppins-semibold text-[16px] text-center">
